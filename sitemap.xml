@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kookcoffee.com/</loc></url>
+  <url><loc>https://kookcoffee.com/about/</loc></url>
+  <url><loc>https://kookcoffee.com/beans/</loc></url>
   <url><loc>https://kookcoffee.com/wholesale/</loc></url>
+  <url><loc>https://kookcoffee.com/coffeebar/</loc></url>
+  <url><loc>https://kookcoffee.com/guide/</loc></url>
+  <url><loc>https://kookcoffee.com/faq/</loc></url>
 </urlset>
