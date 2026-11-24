@@ -225,7 +225,7 @@ def build():
 
 <section class="alt"><div class="in">
   <p class="kicker">QUALITY · 품질 관리</p>
-  <h2>볶고, 재고, 마셔 보고 보냅니다</h2>
+  <h2>볶고, 측정하고, 마셔 보고 보냅니다</h2>
   {PROCESS}
 </div></section>
 
