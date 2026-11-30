@@ -100,3 +100,21 @@ details p{margin-top:8px;font-size:15px;color:var(--sub)}
 .contact .btn.ghost{color:#fff}
 footer{padding:40px 0 56px;font-size:13px;color:#888;line-height:1.9}
 footer a{color:#888}
+.hero{background-image:url(/img/beans.jpg);background-position:center 45%}
+.hero-shop a{white-space:nowrap}
+section.tight{padding:8px 0 64px}
+.page-head .btns{margin-top:26px}
+[id]{scroll-margin-top:72px}
+.process .shot{padding:0;overflow:hidden}
+.process .shot img{width:100%;height:100%;object-fit:cover}
+.split img.tall{aspect-ratio:4/5;object-position:center top}
+.split img.top{object-position:center 22%}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pair img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 30%}
+@media(max-width:600px){.pair{grid-template-columns:1fr}.btns .btn{width:100%;justify-content:space-between}}
+.policy{max-width:760px}
+.policy h3{margin-top:34px;font-size:18px;font-weight:800}
+.policy h3:first-child{margin-top:0}
+.policy p{margin-top:8px;font-size:15.5px;color:var(--sub)}
+.policy .date{margin-top:40px;color:#888}
+.hero::before{background:linear-gradient(180deg,rgba(0,0,0,.38) 0%,rgba(0,0,0,.66) 50%,rgba(0,0,0,.9) 100%)}
