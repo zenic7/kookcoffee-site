@@ -5,7 +5,7 @@ import os, json
 ROOT = os.path.dirname(os.path.abspath(__file__))
 STORE = "https://smartstore.naver.com/kookcoffeeroasters"
 SUB = STORE + "/products/13041219806"
-FORM = "https://docs.google.com/forms/d/1qflHrpAakVopUHz_Ob6kJJq-a0fnHaOmWz6nIRIs2hw/viewform"
+FORM = "https://docs.google.com/forms/d/e/1FAIpQLSeX3ZkQ2BTnq90Vz88jP0hwBI0DKdtCiyBFRJp2_1UiJfOwhg/viewform"
 TEL = "0507-1398-7719"
 MAP = "https://m.place.naver.com/restaurant/1770056361/home"
 DM = "https://ig.me/m/kookwon_coffee"
@@ -55,10 +55,10 @@ fbq('init','1731706134552711');fbq('track','PageView');
 <section class="contact" id="contact"><div class="in">
   <p class="kicker">CONTACT · 문의</p>
   <h2>원두 납품 문의</h2>
-  <p class="lead">인스타그램 DM으로 상호와 지역을 알려 주세요. 정국원이 직접 답하고, 상담 뒤 매장으로 찾아가 맛을 보여드립니다. 카페 오픈 전이어도 괜찮습니다.</p>
+  <p class="lead">납품 문의서에 상호와 지역을 남겨 주세요. 정국원이 직접 연락드리고, 상담 뒤 매장으로 찾아가 맛을 보여드립니다. 커피바에 오셔서 맛보셔도 됩니다. 카페 오픈 전이어도 괜찮습니다.</p>
   <div class="btns">
-    <a class="btn main" href="{DM}">인스타그램 DM으로 문의 <small>@kookwon_coffee</small></a>
-    <a class="btn ghost" href="{FORM}">납품 문의서 작성 <small>FORM</small></a>
+    <a class="btn main" href="{FORM}">원두 납품 문의하기 <small>FORM</small></a>
+    <a class="btn ghost" href="/coffeebar/">커피바에서 직접 맛보기 <small>VISIT</small></a>
     <a class="btn ghost" href="tel:{TEL.replace('-','')}">전화 {TEL}</a>
   </div>
 </div></section>
@@ -82,9 +82,9 @@ LDJSON = """<script type="application/ld+json">
 
 # ---------- 공통 블록 ----------
 def ask(second="line"):
-    """문의 버튼 두 개. 첫 번째 문은 인스타그램 DM, 두 번째는 문의서."""
-    return (f'<div class="btns"><a class="btn main" href="{DM}">인스타그램 DM으로 문의 <small>@kookwon_coffee</small></a>'
-            f'<a class="btn {second}" href="{FORM}">납품 문의서 작성 <small>FORM</small></a></div>')
+    """문의 버튼 두 개. 첫 번째 문은 간단 문의서(모음 시트로 쌓임), 두 번째는 커피바 시음."""
+    return (f'<div class="btns"><a class="btn main" href="{FORM}">원두 납품 문의하기 <small>FORM</small></a>'
+            f'<a class="btn {second}" href="/coffeebar/">커피바에서 직접 맛보기 <small>VISIT</small></a></div>')
 
 FACTS = """
 <div class="facts">
@@ -114,7 +114,7 @@ SUPPORT = """
 
 STEPS = """
 <ol class="steps">
-  <li><b>문의</b><p>인스타그램 DM이나 납품 문의서로 상호와 지역을 알려 주세요.</p></li>
+  <li><b>문의</b><p>납품 문의서로 상호와 지역을 알려 주세요.</p></li>
   <li><b>상담</b><p>정국원이 직접 연락드립니다. 매장 메뉴와 장비, 월 사용량을 듣고 맞는 원두를 추천드립니다.</p></li>
   <li><b>방문 시음</b><p>상담 후 매장으로 찾아가 맛을 보여드립니다. 전북 밖 매장은 상담 때 방법을 안내드립니다. 커피바에 오셔서 맛보셔도 됩니다.</p></li>
   <li><b>정기 납품</b><p>전용 앱으로 주문하면 볶아서 보내드립니다.</p></li>
@@ -159,14 +159,14 @@ ROASTERY = """
 
 PROCESS = """
 <ol class="process">
-  <li><div class="shot"><img src="/img/green.jpg" alt="로스팅 전 생두" loading="lazy"></div><b>생두</b><p>새 생두가 들어오면 샘플 로스터로 먼저 볶아 맛을 잡습니다.</p></li>
-  <li><div class="shot"><img src="/img/beans.jpg" alt="로스터에서 나와 식고 있는 원두" loading="lazy"></div><b>로스팅</b><p>생산 로스터로 옮겨 주문 받은 만큼 볶습니다.</p></li>
+  <li><div class="shot"><img src="/img/green.jpg" alt="로스팅 전 생두" loading="lazy"></div><b>생두</b><p>케냐도 브라질도 수확 시기가 있고 맛있는 시기가 있습니다. 우리는 그때에 가장 맛있는 커피를 골라 로스팅합니다.</p></li>
+  <li><div class="shot"><img src="/img/beans.jpg" alt="로스터에서 나와 식고 있는 원두" loading="lazy"></div><b>로스팅</b><p>주문 받은 만큼 볶습니다.</p></li>
   <li><div class="shot"><img src="/img/cupping.jpg" alt="커핑 테이블에 놓인 컵" loading="lazy"></div><b>컵 확인</b><p>볶은 원두는 컵으로 먼저 마셔 봅니다. 떫음이나 쓴맛이 나면 보내지 않습니다.</p></li>
   <li><div class="shot"><img src="/img/packing.jpg" alt="출고를 기다리는 원두 봉투" loading="lazy"></div><b>출고</b><p>확인한 원두를 포장해 택배로 보냅니다.</p></li>
 </ol>"""
 
 FAQ = [
-    ("문의는 어떻게 하나요?", "인스타그램 @kookwon_coffee로 DM을 보내시거나 납품 문의서를 남겨 주세요. 정국원이 직접 연락드립니다."),
+    ("문의는 어떻게 하나요?", "납품 문의서를 남겨 주세요. 정국원이 직접 연락드립니다."),
     ("납품 전에 맛을 볼 수 있나요?", "네. 문의 주시면 먼저 상담하고, 매장으로 찾아가 맛을 보여드립니다. 익산 커피바에 오셔서 맛보셔도 됩니다."),
     ("소량으로도 납품받을 수 있나요?", "가능합니다. 월 사용량을 알려주시면 맞춰서 안내드립니다."),
     ("카페 오픈 전인데 상담받을 수 있나요?", "네. 원두 선택부터 메뉴 레시피까지 오픈 준비 단계에서 함께 잡아드립니다."),
@@ -182,13 +182,13 @@ def faq_html(items):
     return "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in items)
 
 PRIVACY = [
-    ("1. 받는 정보", ["성함, 연락처, 상호명, 지역·주소", "(선택) 업종, 쓰고 있는 원두와 장비, 월 사용량, 상담 가능한 시간, 문의 내용"]),
+    ("1. 받는 정보", ["성함, 연락처, 상호명과 지역", "(선택) 저희를 알게 된 경로"]),
     ("2. 쓰는 곳", ["원두 납품 상담, 방문 시음 일정 잡기, 견적 안내. 이 밖의 용도로 쓰지 않습니다."]),
     ("3. 보관 기간", ["문의하신 날부터 1년. 거래를 시작하면 거래가 끝날 때까지 보관합니다.", "기간이 지나면 바로 지웁니다. 세금계산서처럼 법으로 보관 기간이 정해진 자료는 그 기간 동안 보관합니다."]),
     ("4. 다른 곳에 주는지", ["제3자에게 제공하지 않습니다."]),
-    ("5. 문의를 받는 도구", ["문의 양식은 Google LLC의 구글 폼, Meta Platforms의 인스타그램·페이스북 기능으로 받습니다.", "남기신 내용은 이 회사들의 서버(국외)에 저장됩니다."]),
+    ("5. 문의를 받는 도구", ["문의 양식은 Google LLC의 구글 폼으로 받습니다.", "남기신 내용은 이 회사의 서버(국외)에 저장됩니다."]),
     ("6. 본인의 권리", ["언제든 내 정보를 보여 달라, 고쳐 달라, 지워 달라고 요청하실 수 있습니다. 아래 연락처로 알려 주시면 바로 처리합니다."]),
-    ("7. 책임자", ["쿡커피로스터즈 대표 정국원", "전북특별자치도 익산시 군익로11길 5 1층", ph("공개할 전화번호와 이메일")]),
+    ("7. 책임자", ["쿡커피로스터즈 대표 정국원", "전북특별자치도 익산시 군익로11길 5 1층", "전화 0507-1398-7719", "이메일 7zenic@gmail.com"]),
 ]
 
 GUIDE_POSTS = [
@@ -271,7 +271,7 @@ def build():
 <section class="page-head"><div class="in">
   <p class="kicker">ABOUT · 쿡커피 소개</p>
   <h1>원두를 볶는 정국원입니다</h1>
-  <p class="lead">쿡커피로스터즈는 익산의 스페셜티 커피 로스터리입니다. 15년째 원두를 볶고 있습니다. 대회 수상 20회, 2027 코리아 브루어스컵 챔피언십 준결선 1위, 결선 4위. 익산에서 로스터리와 커피바를 운영합니다.</p>
+  <p class="lead">쿡커피로스터즈는 익산의 스페셜티 커피 로스터리입니다. 15년째 원두를 볶고 있습니다. 대회 수상 20회, 2027 코리아 브루어스컵 챔피언십 결선 4위. 익산에서 로스터리와 커피바를 운영합니다.</p>
 </div></section>
 <section><div class="in split">
   <div class="txt">
