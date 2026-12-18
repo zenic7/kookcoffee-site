@@ -389,7 +389,7 @@ def build():
 </div></section>
 <section><div class="in policy">
   {items}
-  <p class="date">시행일: 2026년 12월 1일</p>
+  <p class="date">시행일: 2026년 12월 18일</p>
 </div></section>
 """
     sm.append(page("/privacy/", "개인정보처리방침 | 쿡커피로스터즈", "쿡커피로스터즈 개인정보처리방침. 원두 납품 문의로 받은 정보의 항목, 쓰는 곳, 보관 기간.", body))
