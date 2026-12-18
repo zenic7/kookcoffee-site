@@ -37,6 +37,7 @@ def page(path, title, desc, body, hero=False):
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="https://kookcoffee.com/img/og.jpg">
 <meta property="og:url" content="https://kookcoffee.com{path}">
+<meta name="naver-site-verification" content="18fba7a319c7fd13ee628a78392087c691b2a1dc">
 <link rel="icon" href="/img/logo.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="/assets/site.css">
